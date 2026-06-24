@@ -1,0 +1,26 @@
+# Output / artefatti runtime
+graphify-out/
+**/graphify-out/
+*.log
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+.coverage
+
+# Node
+node_modules/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Segreti — non committare mai credenziali
+.env
+*.env
+**/secrets*
+*_token*
+*credentials*
